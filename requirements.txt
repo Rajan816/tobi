@@ -1,5 +1,1 @@
-streamlit
-firebase-admin
-pyrebase4
-python-dotenv
-uuid
+streamlit==1.46.1
